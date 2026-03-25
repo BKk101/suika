@@ -1,0 +1,62 @@
+{
+  "id": "cosmic-gems",
+  "name": "Cosmic Gems",
+  "description": "기하학 도형과 보석 느낌의 대체 테마",
+  "dropPool": [1, 1, 2, 2, 3, 4],
+  "levels": [
+    {
+      "level": 1,
+      "name": "Dust",
+      "radius": 20,
+      "shape": "diamond",
+      "fill": "#5dade2",
+      "stroke": "#3d84b8",
+      "label": "1"
+    },
+    {
+      "level": 2,
+      "name": "Shard",
+      "radius": 28,
+      "shape": "square",
+      "fill": "#48c9b0",
+      "stroke": "#319680",
+      "label": "2"
+    },
+    {
+      "level": 3,
+      "name": "Crystal",
+      "radius": 38,
+      "shape": "diamond",
+      "fill": "#af7ac5",
+      "stroke": "#8d63a0",
+      "label": "3"
+    },
+    {
+      "level": 4,
+      "name": "Nova",
+      "radius": 50,
+      "shape": "roundedSquare",
+      "fill": "#f5b041",
+      "stroke": "#cb8f2e",
+      "label": "4"
+    },
+    {
+      "level": 5,
+      "name": "Core",
+      "radius": 64,
+      "shape": "circle",
+      "fill": "#ec7063",
+      "stroke": "#c65547",
+      "label": "5"
+    },
+    {
+      "level": 6,
+      "name": "Galaxy",
+      "radius": 80,
+      "shape": "circle",
+      "fill": "#34495e",
+      "stroke": "#223140",
+      "label": "6"
+    }
+  ]
+}

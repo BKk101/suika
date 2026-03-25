@@ -1,0 +1,71 @@
+{
+  "id": "fruit-classic",
+  "name": "Classic Fruit",
+  "description": "과일 느낌의 기본 수박 게임 테마",
+  "dropPool": [1, 2, 3, 4, 5],
+  "levels": [
+    {
+      "level": 1,
+      "name": "Cherry",
+      "radius": 22,
+      "shape": "circle",
+      "fill": "#ff6b6b",
+      "stroke": "#d9485f",
+      "label": "C"
+    },
+    {
+      "level": 2,
+      "name": "Strawberry",
+      "radius": 28,
+      "shape": "roundedSquare",
+      "fill": "#ff8e72",
+      "stroke": "#df7555",
+      "label": "S"
+    },
+    {
+      "level": 3,
+      "name": "Grape",
+      "radius": 34,
+      "shape": "circle",
+      "fill": "#9f7aea",
+      "stroke": "#7f61c3",
+      "label": "G"
+    },
+    {
+      "level": 4,
+      "name": "Orange",
+      "radius": 42,
+      "shape": "circle",
+      "fill": "#ffb347",
+      "stroke": "#d08d33",
+      "label": "O"
+    },
+    {
+      "level": 5,
+      "name": "Apple",
+      "radius": 52,
+      "shape": "roundedSquare",
+      "fill": "#ef5350",
+      "stroke": "#cb4441",
+      "label": "A"
+    },
+    {
+      "level": 6,
+      "name": "Melon",
+      "radius": 64,
+      "shape": "circle",
+      "fill": "#8bcf7a",
+      "stroke": "#6ca85d",
+      "label": "M"
+    },
+    {
+      "level": 7,
+      "name": "Watermelon",
+      "radius": 82,
+      "shape": "circle",
+      "fill": "#2f9e62",
+      "stroke": "#227749",
+      "label": "W"
+    }
+  ]
+}

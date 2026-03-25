@@ -1,0 +1,14 @@
+{
+  "themes": [
+    {
+      "id": "fruit-classic",
+      "name": "Classic Fruit",
+      "path": "./themes/fruit-classic/metadata.json"
+    },
+    {
+      "id": "cosmic-gems",
+      "name": "Cosmic Gems",
+      "path": "./themes/cosmic-gems/metadata.json"
+    }
+  ]
+}
